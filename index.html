@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting to Know JS</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        #header {
+            background-color: #d23d5d;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+        }
+        #footer {
+            background-color: #f0d55c;
+            text-align: center;
+            padding: 1em 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        div {
+            width: fit-content;
+            text-align: center;
+            margin: 20px auto;
+        }
+        button {
+            margin: 10px auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            background-color: #ab4b4b;
+            color: white;
+        }
+        p {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">headerderrr</header>
+    <footer id="footer">footurrrrr</footer>
+    <div id="buttons">
+        Item 1
+        <button onclick="document.getElementById('header').style.backgroundColor='#4c61af';">
+            Highlight header
+        </button>
+
+        <button onclick="document.getElementById('footer').style.backgroundColor='#61af4c';">
+            Highlight footer  
+        </button>
+
+        <button onclick="document.getElementById('header').style.backgroundColor='#d23d5d'; document.getElementById('footer').style.backgroundColor='#f0d55c';">
+                Clear highlights
+        </button>
+    </div>
+
+    <div id="time">
+        Item 2
+        <button type="button" onclick="document.getElementById('demo').textContent = new Date().toLocaleDateString('en-US', { weekday: 'long' });">
+            Today is a...
+        </button>
+        <p id="demo"></p>
+    </div>
+
+    <div id="math">
+        Item 3
+        <input type="number" id="num1" placeholder="First number">
+        <input type="number" id="num2" placeholder="Second number">
+        <button onclick="const n1 = document.getElementById('num1').value; const n2 = document.getElementById('num2').value; const sum = parseFloat(n1) + parseFloat(n2); document.getElementById('sumResult').textContent = 'The sum of ' + n1 + ' and ' + n2 + ' is ' + sum;">Get sum</button>
+        <p id="sumResult"></p>
+    </div>
+</body>
+</html>
